@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
 import Cart from './components/Cart/Cart'
 import CheckoutForm from './components/CheckoutForm/CheckoutForm'
@@ -9,7 +9,7 @@ import CartProvider from './context/CartProvider'
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <CartProvider>
         <NavBar />
         <Routes>
@@ -20,7 +20,7 @@ function App() {
           <Route path="/checkout" element={<CheckoutForm />} />
         </Routes>
       </CartProvider>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
